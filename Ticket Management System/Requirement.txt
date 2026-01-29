@@ -1,0 +1,57 @@
+Movie Ticket Booking System 
+
+This system makee it easy for users to browse movies, view showtimes, select seats, and book tickets online. It helps theatres manage movie schedules, seat availability, and bookings efficiently. by automating seat reservation and payments, it improves the ticketing experience and reduces errors like double bookings. Users also recieve timely booking confirmations and notifications for a smooth experience.
+
+What to do? 
+
+  Core Features : 
+  
+      • Browse movies by date, genre or theater.
+      • View avilable shows (date/time) per theater.
+      • Select and reserve specific seats.
+      • Book and pay for tickets securely.
+      • Admin panel to add/update movies, theaters, shows and seat availability.
+      • Booking history for users.
+      • Email confirmation of bookings.
+
+
+Module-wise Description : 
+
+       1.   User Module : 
+              User registration, login, profile management, and booking history.
+
+      2.  Movie Module : 
+            CRUD operations on movies - title, genre, duration, rating, poster.
+
+      3. Theater Module : 
+           Manage theaters with location details and seat layout info.
+
+      4. Show Module: 
+           Create and manage showtimes for movies at specific theaters.
+
+      5. Seat Booking Module: 
+           Select and lock seats for a show; handle seat availability in real-time to avoid double booking.
+      
+     6. Booking Module:  
+          Manage ticket booking lifecycle - booking creation, payment status cancellation.
+     
+    7. Payment Module : 
+         Integrate payment gateway or simulate payment confirmation.
+  
+    8. Notification Module:
+        Send email confirmation for bookings and cancellation.
+ 
+Tech Stack: 
+Backend: Spring Boot,JPA,REST--for building the server and APIs.
+Database:MySQL/MongoDB--to store user, product and order data.
+Frontend: Thymeleaf (server-rendered pages) or React (interactive client app).
+Security: Spring Security -- for user login and role - based access.
+Razor Pay/Stripe/casehfree: For making payment after the booking 
+
+Deployment: Render/Relative/Netlify
+
+N.B: Use JWT if you use React: for Thymeleaf, JWT is not required.
+
+Testing: 
+       •   Write JUnit 5 and Mockito unit tests for backend services. (Controller, Service, Repository)
+      • Perform end-to-end testing for user workflows.
